@@ -1301,7 +1301,7 @@ __metadata:
     preact-iso: "npm:^2.12.2"
     preact-render-to-string: "npm:^6.8.4"
     typescript: "npm:^7.0.2"
-    vite: "npm:^8.4.2"
+    vite: "npm:^8.4.3"
   languageName: unknown
   linkType: soft
 
@@ -1555,7 +1555,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.2":
+"vite@npm:^8.4.3":
   version: 8.4.3
   resolution: "vite@npm:8.4.3"
   dependencies:
