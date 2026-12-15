@@ -1540,8 +1540,8 @@ __metadata:
   linkType: hard
 
 "vite-prerender-plugin@npm:^0.5.8":
-  version: 0.5.13
-  resolution: "vite-prerender-plugin@npm:0.5.13"
+  version: 0.5.15
+  resolution: "vite-prerender-plugin@npm:0.5.15"
   dependencies:
     kolorist: "npm:^1.8.0"
     magic-string: "npm:0.x >= 0.26.0"
@@ -1551,7 +1551,7 @@ __metadata:
     stack-trace: "npm:^1.0.0-pre2"
   peerDependencies:
     vite: 5.x || 6.x || 7.x || 8.x
-  checksum: 10c0/474feed1faac452f62c501330f0109e9c2a9ddac84bd27acc4ecb8ff92f1f0670abc1949ed8eff45957108ce65b94cd24f3b1ceae45cf3ffa75e11e0591f4bc4
+  checksum: 10c0/85b4de89b1ee047b08a57924ad171a33fa96cce5dc4b5334291adc226d39e1a2564562a456556cbde4f37e0b656d3cf8d78197636527da3b3d2c74c31a98fdec
   languageName: node
   linkType: hard
 
