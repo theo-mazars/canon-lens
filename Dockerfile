@@ -23,7 +23,7 @@ RUN yarn build \
       -exec gzip -9 -k {} +
 
 # ---- Runtime stage: static files served by unprivileged nginx ----
-FROM nginxinc/nginx-unprivileged:alpine-slim@sha256:a8cb0f33d51fa107c96fd2bd3a71aaf564ec131e9d2bdf8700944f0ed8b170d7
+FROM nginx/nginx-unprivileged:alpine3.24@sha256:49e1d0154e09907c0042c8ac6c48b760c3f1a36d0859bbe29be7738134d794b8
 
 COPY --link nginx.conf /etc/nginx/conf.d/default.conf
 COPY --link --from=build /app/dist /usr/share/nginx/html
